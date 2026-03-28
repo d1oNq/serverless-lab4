@@ -1,0 +1,20 @@
+# Local .terraform directories and cache
+.terraform/
+.terraform.*
+!**/.terraform.lock.hcl
+
+# Local state files (if generated accidentally)
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+
+# Variables files containing sensitive data
+*.tfvars
+.env
+
+# Python & AWS Lambda (НОВЕ ДЛЯ 4-Ї ЛАБИ)
+__pycache__/
+*.pyc
+*.zip
